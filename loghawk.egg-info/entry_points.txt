@@ -1,0 +1,2 @@
+[console_scripts]
+loghawk = loghawk.cli:main

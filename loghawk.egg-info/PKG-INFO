@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: loghawk
+Version: 1.0.0
+Summary: Log analyzer and threat detector for web apps and systems
+Author: Sanskar
+Requires-Dist: click
+Requires-Dist: rich
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary

@@ -1,0 +1,12 @@
+Mar 15 10:10:01 server sshd: Failed password for root from 45.33.32.156 port 22 ssh2
+Mar 15 10:10:03 server sshd: Failed password for root from 45.33.32.156 port 22 ssh2
+Mar 15 10:10:05 server sshd: Failed password for admin from 45.33.32.156 port 22 ssh2
+Mar 15 10:10:07 server sshd: Failed password for ubuntu from 45.33.32.156 port 22 ssh2
+Mar 15 10:10:09 server sshd: Failed password for root from 45.33.32.156 port 22 ssh2
+Mar 15 10:10:11 server sshd: Invalid user guest from 45.33.32.156 port 22
+Mar 15 10:15:00 server sshd: Accepted password for sanskar from 192.168.1.10 port 22 ssh2
+Mar 15 10:25:01 server sshd: Failed password for root from 198.51.100.5 port 22 ssh2
+Mar 15 10:25:03 server sshd: Failed password for root from 198.51.100.5 port 22 ssh2
+Mar 15 10:25:05 server sshd: Failed password for root from 198.51.100.5 port 22 ssh2
+Mar 15 10:25:07 server sshd: Failed password for root from 198.51.100.5 port 22 ssh2
+Mar 15 10:25:09 server sshd: Failed password for root from 198.51.100.5 port 22 ssh2

@@ -1,0 +1,12 @@
+setup.py
+loghawk/__init__.py
+loghawk/analyzer.py
+loghawk/cli.py
+loghawk/display.py
+loghawk/parser.py
+loghawk.egg-info/PKG-INFO
+loghawk.egg-info/SOURCES.txt
+loghawk.egg-info/dependency_links.txt
+loghawk.egg-info/entry_points.txt
+loghawk.egg-info/requires.txt
+loghawk.egg-info/top_level.txt
